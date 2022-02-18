@@ -1,0 +1,1 @@
+Selecting the crystal Oscillator for STM32 series at [AN2867](https://www.st.com/resource/en/application_note/cd00221665-oscillator-design-guide-for-stm8af-al-s-stm32-mcus-and-mpus-stmicroelectronics.pdf)
